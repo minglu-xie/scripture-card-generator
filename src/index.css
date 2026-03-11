@@ -1,0 +1,466 @@
+/* Google Fonts loaded via <link crossorigin> in index.html for export compatibility */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: "Inter", "Noto Sans SC", sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+/* Card Specific Typography Utilities */
+.font-book {
+  font-family: "Noto Serif SC", "Inter", serif;
+  font-weight: 900;
+}
+
+.font-book-playfair {
+  font-family: "Playfair Display", serif;
+  font-weight: 900;
+}
+
+.font-book-dm {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+}
+
+.font-main {
+  font-family: "Noto Sans SC", sans-serif;
+  font-weight: 900;
+}
+
+.font-sub {
+  font-family: "Noto Sans SC", sans-serif;
+  font-weight: 500;
+}
+
+.font-eng {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+}
+
+/* Highlight Marker Styles */
+#scripture-card mark {
+  background-color: var(--highlight-bg, #fce4d6) !important;
+  padding: 2px 6px;
+  margin: 0 2px;
+  border-radius: 4px;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Background Gradients (Diagonal & Linear) */
+.bg-diagonal-blush {
+  background: linear-gradient(135deg, #f8d7da 50%, #f5c6cb 50%);
+}
+.bg-diagonal-sky {
+  background: linear-gradient(135deg, #d1ecf1 50%, #bee5eb 50%);
+}
+.bg-diagonal-mint {
+  background: linear-gradient(135deg, #d4edda 50%, #c3e6cb 50%);
+}
+.bg-diagonal-peach {
+  background: linear-gradient(135deg, #fce4d6 50%, #f8d1b8 50%);
+}
+.bg-diagonal-lavender {
+  background: linear-gradient(135deg, #e2d5f1 50%, #d4c1ec 50%);
+}
+.bg-diagonal-cloud {
+  background: linear-gradient(135deg, #f8f9fa 50%, #e9ecef 50%);
+}
+
+.bg-soft-blush {
+  background: linear-gradient(var(--gradient-angle, 180deg), #f8d7da 0%, #f5c6cb 100%);
+}
+.bg-soft-sky {
+  background: linear-gradient(var(--gradient-angle, 180deg), #d1ecf1 0%, #bee5eb 100%);
+}
+.bg-soft-mint {
+  background: linear-gradient(var(--gradient-angle, 180deg), #d4edda 0%, #c3e6cb 100%);
+}
+.bg-soft-peach {
+  background: linear-gradient(var(--gradient-angle, 180deg), #fce4d6 0%, #f8d1b8 100%);
+}
+.bg-soft-lavender {
+  background: linear-gradient(var(--gradient-angle, 180deg), #e2d5f1 0%, #d4c1ec 100%);
+}
+.bg-soft-cloud {
+  background: linear-gradient(var(--gradient-angle, 180deg), #f8f9fa 0%, #e9ecef 100%);
+}
+
+.bg-solid-blush {
+  background-color: #f8d7da;
+}
+.bg-solid-sky {
+  background-color: #d1ecf1;
+}
+.bg-solid-mint {
+  background-color: #d4edda;
+}
+.bg-solid-peach {
+  background-color: #fce4d6;
+}
+.bg-solid-lavender {
+  background-color: #e2d5f1;
+}
+.bg-solid-cloud {
+  background-color: #f8f9fa;
+}
+
+/* Tricolor Gradients — Old Palette */
+.bg-tricolor-blush {
+  background: linear-gradient(var(--gradient-angle, 180deg), #fce4e8 0%, #f8d7da 50%, #f5c6cb 100%);
+}
+.bg-tricolor-sky {
+  background: linear-gradient(var(--gradient-angle, 180deg), #e0f2f6 0%, #d1ecf1 50%, #bee5eb 100%);
+}
+.bg-tricolor-mint {
+  background: linear-gradient(var(--gradient-angle, 180deg), #e2f1e4 0%, #d4edda 50%, #c3e6cb 100%);
+}
+.bg-tricolor-peach {
+  background: linear-gradient(var(--gradient-angle, 180deg), #fdeee2 0%, #fce4d6 50%, #f8d1b8 100%);
+}
+.bg-tricolor-lavender {
+  background: linear-gradient(var(--gradient-angle, 180deg), #ebe0f5 0%, #e2d5f1 50%, #d4c1ec 100%);
+}
+.bg-tricolor-cloud {
+  background: linear-gradient(var(--gradient-angle, 180deg), #ffffff 0%, #f8f9fa 50%, #e9ecef 100%);
+}
+
+/* ============================================
+   莫兰迪色系 (Morandi Palette) — 新增
+   ============================================ */
+
+/* Slate Blue 灰蓝 */
+.bg-diagonal-slate {
+  background: linear-gradient(135deg, #a7b8c8 50%, #8fa1b5 50%);
+}
+.bg-soft-slate {
+  background: linear-gradient(var(--gradient-angle, 180deg), #a7b8c8 0%, #8fa1b5 100%);
+}
+.bg-solid-slate {
+  background-color: #a7b8c8;
+}
+
+/* Sage Green 豆沙绿 */
+.bg-diagonal-sage {
+  background: linear-gradient(135deg, #b2c2b1 50%, #9baf99 50%);
+}
+.bg-soft-sage {
+  background: linear-gradient(var(--gradient-angle, 180deg), #b2c2b1 0%, #9baf99 100%);
+}
+.bg-solid-sage {
+  background-color: #b2c2b1;
+}
+
+/* Dusty Pink 脏粉 */
+.bg-diagonal-dusty {
+  background: linear-gradient(135deg, #dda7a5 50%, #d1928f 50%);
+}
+.bg-soft-dusty {
+  background: linear-gradient(var(--gradient-angle, 180deg), #dda7a5 0%, #d1928f 100%);
+}
+.bg-solid-dusty {
+  background-color: #dda7a5;
+}
+
+/* Muted Lavender 香芋紫 */
+.bg-diagonal-mauvelav {
+  background: linear-gradient(135deg, #d1b3c4 50%, #c09db3 50%);
+}
+.bg-soft-mauvelav {
+  background: linear-gradient(var(--gradient-angle, 180deg), #d1b3c4 0%, #c09db3 100%);
+}
+.bg-solid-mauvelav {
+  background-color: #d1b3c4;
+}
+
+/* Cream 奶油黄 */
+.bg-diagonal-cream {
+  background: linear-gradient(135deg, #e2d9c8 50%, #d6c5a9 50%);
+}
+.bg-soft-cream {
+  background: linear-gradient(var(--gradient-angle, 180deg), #e2d9c8 0%, #d6c5a9 100%);
+}
+.bg-solid-cream {
+  background-color: #e2d9c8;
+}
+
+/* Soft Coral 珊瑚粉 */
+.bg-diagonal-coral {
+  background: linear-gradient(135deg, #e8a0a0 50%, #db8e8e 50%);
+}
+.bg-soft-coral {
+  background: linear-gradient(var(--gradient-angle, 180deg), #e8a0a0 0%, #db8e8e 100%);
+}
+.bg-solid-coral {
+  background-color: #e8a0a0;
+}
+
+/* Muted Teal 暗青 */
+.bg-diagonal-teal {
+  background: linear-gradient(135deg, #9dbfbf 50%, #87adad 50%);
+}
+.bg-soft-teal {
+  background: linear-gradient(var(--gradient-angle, 180deg), #9dbfbf 0%, #87adad 100%);
+}
+.bg-solid-teal {
+  background-color: #9dbfbf;
+}
+
+/* Pale Periwinkle 淡蓝灰 */
+.bg-diagonal-peri {
+  background: linear-gradient(135deg, #b0b8d0 50%, #9aa4c0 50%);
+}
+.bg-soft-peri {
+  background: linear-gradient(var(--gradient-angle, 180deg), #b0b8d0 0%, #9aa4c0 100%);
+}
+.bg-solid-peri {
+  background-color: #b0b8d0;
+}
+
+/* Tricolor Gradients — Morandi Palette */
+.bg-tricolor-slate {
+  background: linear-gradient(var(--gradient-angle, 180deg), #b8c7d5 0%, #a7b8c8 50%, #8fa1b5 100%);
+}
+.bg-tricolor-sage {
+  background: linear-gradient(var(--gradient-angle, 180deg), #c2d2c1 0%, #b2c2b1 50%, #9baf99 100%);
+}
+.bg-tricolor-dusty {
+  background: linear-gradient(var(--gradient-angle, 180deg), #e8b8b6 0%, #dda7a5 50%, #d1928f 100%);
+}
+.bg-tricolor-mauvelav {
+  background: linear-gradient(var(--gradient-angle, 180deg), #dec4d4 0%, #d1b3c4 50%, #c09db3 100%);
+}
+.bg-tricolor-cream {
+  background: linear-gradient(var(--gradient-angle, 180deg), #ede4d5 0%, #e2d9c8 50%, #d6c5a9 100%);
+}
+.bg-tricolor-coral {
+  background: linear-gradient(var(--gradient-angle, 180deg), #f0b2b2 0%, #e8a0a0 50%, #db8e8e 100%);
+}
+.bg-tricolor-teal {
+  background: linear-gradient(var(--gradient-angle, 180deg), #add0d0 0%, #9dbfbf 50%, #87adad 100%);
+}
+.bg-tricolor-peri {
+  background: linear-gradient(var(--gradient-angle, 180deg), #c0c8dc 0%, #b0b8d0 50%, #9aa4c0 100%);
+}
+
+/* ============================================
+   动态排版 — 关键词/连接词 (P0-2)
+   ============================================ */
+
+.scripture-text {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.scripture-text .hero-keyword {
+  font-family: "Noto Sans SC", sans-serif;
+  font-size: calc(var(--hero-size, 3.8rem) * var(--line-scale, 1));
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  display: inline;
+  color: #2c2c2c;
+}
+
+.scripture-text .keyword {
+  font-family: "Noto Sans SC", sans-serif;
+  font-size: calc(var(--keyword-size, 2.2rem) * var(--line-scale, 1));
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  display: inline;
+  color: #2c2c2c;
+}
+
+.scripture-text .connector {
+  font-family: "Noto Sans SC", sans-serif;
+  font-size: calc(var(--connector-size, 0.88rem) * var(--line-scale, 1));
+  font-weight: 500;
+  line-height: 1.5;
+  display: inline;
+  color: #3a3a3a;
+}
+
+/* Outline text effect (hollow stroke, like Sample 3's 你的话！) */
+.scripture-text .outline-text {
+  -webkit-text-stroke: 2px #2c2c2c;
+  color: transparent;
+  font-weight: 900;
+}
+
+/* Charcoal text color (no pure black) */
+.text-charcoal {
+  color: #2c2c2c;
+}
+.text-charcoal-light {
+  color: #3a3a3a;
+}
+
+/* Book Name Variants (P1-1) */
+.book-outline {
+  -webkit-text-stroke: 1.5px #2c2c2c;
+  color: transparent;
+  text-shadow: 0 1px 3px rgba(44, 44, 44, 0.08);
+}
+
+.book-watermark {
+  font-size: 8rem;
+  opacity: 0.05;
+  position: absolute;
+  top: -1rem;
+  left: -0.5rem;
+  z-index: 0;
+  pointer-events: none;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+}
+
+/* SVG Background Utilities */
+.bg-svg-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.08; /* Very faint */
+  width: 120%;
+  height: auto;
+  pointer-events: none; /* Let clicks pass through */
+  z-index: 0;
+}
+
+/* ============================================
+   Phase 1 — 书卷名装饰 (Book Name Decorations)
+   ============================================ */
+
+.book-underline {
+  display: inline-block;
+  padding-bottom: 6px;
+  border-bottom: 2.5px solid rgba(44, 44, 44, 0.5);
+}
+
+.book-bracket::before,
+.book-bracket::after {
+  font-weight: 300;
+  opacity: 0.4;
+  margin: 0 4px;
+}
+.book-bracket::before { content: '['; }
+.book-bracket::after  { content: ']'; }
+
+.book-box {
+  border: 2px solid rgba(44, 44, 44, 0.45);
+  padding: 2px 10px;
+  display: inline-block;
+}
+
+/* ============================================
+   Phase 1 — 文字阴影 (Text Shadow)
+   ============================================ */
+
+.scripture-text.has-shadow .hero-keyword {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.10);
+}
+.scripture-text.has-shadow .keyword {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.scripture-text.has-shadow .outline-text {
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.06));
+}
+
+/* ============================================
+   Phase 1 — 中文经文字体 (Chinese Fonts)
+   ============================================ */
+
+.font-cn-noto .hero-keyword,
+.font-cn-noto .keyword,
+.font-cn-noto .connector {
+  font-family: "Noto Sans SC", sans-serif;
+}
+
+.font-cn-xiaowei .hero-keyword,
+.font-cn-xiaowei .keyword,
+.font-cn-xiaowei .connector {
+  font-family: "ZCOOL XiaoWei", serif;
+}
+
+.font-cn-mashan .hero-keyword,
+.font-cn-mashan .keyword,
+.font-cn-mashan .connector {
+  font-family: "Ma Shan Zheng", cursive;
+}
+
+.font-cn-kuaile .hero-keyword,
+.font-cn-kuaile .keyword,
+.font-cn-kuaile .connector {
+  font-family: "ZCOOL KuaiLe", cursive;
+}
+
+.font-cn-notoserif .hero-keyword,
+.font-cn-notoserif .keyword,
+.font-cn-notoserif .connector {
+  font-family: "Noto Serif SC", serif;
+}
+
+.font-cn-longcang .hero-keyword,
+.font-cn-longcang .keyword,
+.font-cn-longcang .connector {
+  font-family: "Long Cang", cursive;
+}
+
+.font-cn-zhimang .hero-keyword,
+.font-cn-zhimang .keyword,
+.font-cn-zhimang .connector {
+  font-family: "Zhi Mang Xing", cursive;
+}
+
+.font-cn-liujian .hero-keyword,
+.font-cn-liujian .keyword,
+.font-cn-liujian .connector {
+  font-family: "Liu Jian Mao Cao", cursive;
+}
+
+/* ============================================
+   Phase 2C — 行间小图标 (Inline Icons)
+   ============================================ */
+
+.inline-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.1em;
+  margin: 0 0.15em;
+  opacity: 0.55;
+  color: #2c2c2c;
+}
+
+/* Scale inline icons relative to surrounding text size */
+.hero-keyword .inline-icon,
+.keyword .inline-icon {
+  width: 0.7em;
+  height: 0.7em;
+}
+.connector .inline-icon {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+/* ============================================
+   Phase 3A — 渐变色文字 (Gradient Keywords)
+   ============================================ */
+
+.scripture-text.gradient-keywords .hero-keyword,
+.scripture-text.gradient-keywords .keyword {
+  background: linear-gradient(135deg, var(--highlight-bg, #DDA7A5) 0%, var(--gradient-end, #B2C2B1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
